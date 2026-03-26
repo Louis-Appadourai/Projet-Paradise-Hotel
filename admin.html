@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/main.css">
+    <title>Gestion des Chambres</title>
+</head>
+<body>
+    <header>
+        <h1>Paradise Hotel</h1>
+        <h2>Gestion des Chambres</h2>
+        <nav>
+            <a href="index.html" class="back-to-reservation">Retour à la Réservation</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Ajouter une Chambre</h2>
+          
+            <div class="form-group">
+                <div class="radio-container">
+                    <input type="radio" id="simple" name="room-type" value="simple">
+                    <label for="simple">Simple</label>
+                </div>
+                <div class="radio-container">
+                    <input type="radio" id="double" name="room-type" value="double">
+                    <label for="double">Double</label>
+                </div>
+                <div class="radio-container">
+                    <input type="radio" id="suite" name="room-type" value="suite">
+                    <label for="suite">Suite</label>
+                </div>
+                <div class="radio-container">
+                    <input type="radio" id="penthouse" name="room-type" value="penthouse">
+                    <label for="penthouse">Penthouse</label>
+                </div>
+                <div class="checkbox-container">
+                    <input type="checkbox" id="vue-mer" value="vue mer">
+                    <label for="vue-mer">Vue mer</label>
+                </div>
+            </div>
+            
+            
+            <div class="form-group">
+                <label for="room-price">Prix de la Chambre</label>
+                <input type="number" id="room-price" required>
+            </div>
+            <div class="form-group">
+                <button id="add-room">Ajouter la Chambre</button>
+            </div>
+        </section>
+
+        <section class="room-list">
+            <h2>Chambres Disponibles</h2>
+            <div id="rooms"></div>
+        </section>
+        
+        
+    </main>
+    <script type="module" src="admin.js"></script>
+</body>
+</html>
